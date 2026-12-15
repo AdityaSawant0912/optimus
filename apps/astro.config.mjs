@@ -11,6 +11,7 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Optimus',
+      components: { Head: './src/components/Head.astro' },
       // NOTE on the /docs subpath: Starlight no longer exposes a `base`
       // option (removed post-0.39 — see the "Use Starlight at a subpath"
       // guide). The actual mechanism is the extra `docs/` nesting under

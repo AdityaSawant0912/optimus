@@ -1,0 +1,9 @@
+---
+// Starlight's own <head>, plus Vantage analytics on every docs page.
+import Default from "@astrojs/starlight/components/Head.astro";
+---
+
+<Default><slot /></Default>
+<script>
+  import "../vantage";
+</script>
