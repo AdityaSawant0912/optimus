@@ -11,6 +11,12 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Optimus',
+      head: [
+        { tag: 'meta', attrs: { property: 'og:image', content: 'https://optimus.adityasawant.dev/og.png' } },
+        { tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
+        { tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
+        { tag: 'meta', attrs: { property: 'og:image:alt', content: 'Optimus' } },
+      ],
       components: { Head: './src/components/Head.astro' },
       // NOTE on the /docs subpath: Starlight no longer exposes a `base`
       // option (removed post-0.39 — see the "Use Starlight at a subpath"
